@@ -1,0 +1,12 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="50"
+  height="50"
+  viewBox="0 0 50 50"
+>
+  <!-- Green Circle -->
+  <circle cx="25" cy="25" r="18" fill="white"/>
+
+  <!-- Spotify Style Play Icon -->
+  <path d="M21 17L34 25L21 33V17Z" fill="black"/>
+</svg>

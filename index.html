@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="utility.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <!-- For poppins font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- for prompt font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <!-- for karla font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Karla:wght@200;300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <title>Spotify - Web Player</title>
+  </head>
+  <body>
+    <div class="container flex">
+      <div class="left bg-black">
+        <div class="home bg-grey rounded m-1 p-1">
+          <div class="logo">
+            <img class="invert" src="spotify.svg" style="width: 20px" />
+          </div>
+          <ul>
+            <li><img class="invert" src="home.svg" alt="home" />Home</li>
+            <li>
+              <img
+                class="invert"
+                src="search.svg"
+                alt="search"
+                style="width: 14px"
+              />Search
+            </li>
+          </ul>
+        </div>
+        <div class="library bg-grey rounded m-1 p-1">
+          <div class="heading">
+            <img class="invert" style="width: 25px" src="library.svg" />
+            <h3>Your Library</h3>
+          </div>
+          <div class="sidebar-footer">
+            <a href="#">Legal</a>
+            <a href="#">Privacy Center</a>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Cookies</a>
+            <a href="#">About Ads</a>
+            <a href="#">Accessibility</a>
+          </div>
+        </div>
+      </div>
+      <div class="right bg-grey rounded">
+        <div class="header">
+          <nav>
+            <nav>
+              <i class="fa-solid fa-chevron-left" style="color: white"></i>
+              <i class="fa-solid fa-chevron-right" style="color: white"></i>
+            </nav>
+          </nav>
+          <div class="buttons">
+            <button class="signup-btn">Sign up</button>
+            <button class="login-btn">Log in</button>
+          </div>
+        </div>
+        <div class="spotify-playlist">
+          <h1>Spotify Playlists</h1>
+          <div class="container-cards">
+            <div class="card">
+              <div class="play">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="40"
+                  height="40"
+                  viewBox="0 0 24 24"
+                  fill="#1DB954"
+                >
+                  <circle cx="12" cy="12" r="9.5" fill="#1fdf64" />
+                  <polygon points="10,8 17,12 10,16" fill="black" />
+                </svg>
+              </div>
+              <img
+                src="https://pickasso.spotifycdn.com/image/ab67c0de0000deef/dt/v1/img/artistmix/5goEfEtiQpnBEZBfGGeCrL/en-GB"
+              />
+              <h2>Atta-Ullah</h2>
+              <p>Nadeem Hazarwi and Zeeshan rokhri sons</p>
+            </div>
+            <div class="card">
+              <div class="play">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="40"
+                  height="40"
+                  viewBox="0 0 24 24"
+                  fill="#1DB954"
+                >
+                  <circle cx="12" cy="12" r="9.5" fill="#1fdf64" />
+                  <polygon points="10,8 17,12 10,16" fill="black" />
+                </svg>
+              </div>
+              <img
+                src="https://pickasso.spotifycdn.com/image/ab67c0de0000deef/dt/v1/img/artistmix/5goEfEtiQpnBEZBfGGeCrL/en-GB"
+              />
+              <h2>Atta-Ullah</h2>
+              <p>Nadeem Hazarwi and Zeeshan rokhri sons</p>
+            </div>
+          </div>
+          <div class="playbar">
+            <div class="song-info">
+              
+            </div>
+            <div class="song-buttons">
+              <img class="pn-btn" src="previous.svg" />
+              <img class="p-btn" src="play.svg" />
+              <img class="pn-btn" src="next.svg" />
+              <div class="song-time">
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>

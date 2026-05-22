@@ -1,0 +1,14 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="50"
+  height="50"
+  viewBox="0 0 50 50"
+>
+  <!-- Green Circle -->
+  <circle cx="25" cy="25"  />
+
+  <!-- Next Icon -->
+  <rect x="31" y="17" width="3" height="16" fill="grey" />
+
+  <polygon points="19,17 29,25 19,33" fill="grey"/>
+</svg>
